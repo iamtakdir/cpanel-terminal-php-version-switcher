@@ -7,15 +7,6 @@ A simple interactive Bash tool to **switch PHP versions in cPanel terminal** and
 
 ---
 
-## 📥 Installation (via GitHub)
-
-```bash
-git clone https://github.com/iamtakdir/cpanel-terminal-php-version-switcher.git
-cd cpanel-terminal-php-version-switcher
-```
-
----
-
 ## 📥 Quick Install (via Wget)
 
 ```bash
